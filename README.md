@@ -2,7 +2,7 @@
 
 A static HTML, CSS, and JavaScript website hosted in a private **Amazon S3** bucket and delivered over HTTPS via **Amazon CloudFront** using **Origin Access Control (OAC)**—documented in a [short deployment write-up on LinkedIn](https://lnkd.in/p/d7KcDWVk).
 
-![Live site served via CloudFront](assets/cloudfront-deployment.png)
+![Live site served via CloudFront](assets/cloudfront-deployment.jpeg)
 
 ## Architecture
 Rather than making the S3 bucket public, the setup follows standard AWS static hosting practices:
