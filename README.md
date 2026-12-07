@@ -14,7 +14,7 @@ Rather than making the S3 bucket public, the setup follows standard AWS static h
 ## Project Structure
 ```text
 ├── assets/
-│   └── cloudfront-deployment.png
+│   └── cloudfront-deployment.jpeg
 ├── index.html
 ├── style.css
 ├── script.js
